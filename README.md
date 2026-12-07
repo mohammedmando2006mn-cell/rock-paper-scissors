@@ -1,53 +1,70 @@
-# rock-paper-scissors# Rock Paper Scissors
+# Rock Paper Scissors
 
-A small browser game written in plain JavaScript. You play against the computer using pop-up boxes.
+A small browser game built with HTML, CSS and plain JavaScript. Pick a move, play against the computer, and try to be the first to win 5 rounds.
+
+## Features
+
+- Clickable image buttons for rock, paper and scissors
+- Random computer moves
+- Live scoreboard for the player and the computer
+- A message after each round showing the result
+- A pop-up when either side reaches 5 wins
+- A **Reset Score** button
+- Dark theme
+
+## How to play
+
+1. Click the rock, paper or scissors image.
+2. The computer picks its move at random.
+3. Read the result below the scoreboard.
+4. The first side to win 5 rounds wins the match.
+
+| Move | Beats |
+|------|-------|
+| Rock | Scissors |
+| Paper | Rock |
+| Scissors | Paper |
+
+If both sides pick the same move, the round is a draw and no one scores.
 
 ## How to run
 
-1. Save the game code as `script.js`.
-2. In the same folder, create `index.html`:
+No installation or build step is needed.
 
-```html
-<!DOCTYPE html>
-<html>
-  <head>
-    <meta charset="UTF-8">
-    <title>Rock Paper Scissors</title>
-  </head>
-  <body>
-    <script src="script.js"></script>
-  </body>
-</html>
+```bash
+git clone https://github.com/mohammedmando2006mn-cell/rock-paper-scissors.git
+cd rock-paper-scissors
 ```
 
-3. Open `index.html` in your browser.
+Then open `index.html` in your browser.
 
-## Controls
+## Project structure
 
-| Input | Action |
-|-------|--------|
-| 1 | Rock |
-| 2 | Paper |
-| 3 | Scissors |
-| 4 | Reset the score |
-| 5 | End the game |
-| Cancel | End the game |
+```
+rock-paper-scissors/
+├── images/
+│   ├── fist.png
+│   ├── hand-paper.png
+│   └── scissors.png
+├── index.html       # Page structure
+├── style.css        # Layout and colors
+├── java-script.js   # Game logic
+└── README.md
+```
 
-Any other input shows "no such option" and asks again.
+## Known issues
 
-## Rules
-
-- Rock beats scissors
-- Paper beats rock
-- Scissors beat paper
-- The same choice is a draw
-
-The score is shown after each round. Draws don't change it. Refreshing the page starts a new game with the score at zero.
+- Resetting the score (with the button or after a match ends) clears the numbers on screen, but not the totals stored in the code. The old score comes back on the next point, and later matches don't end correctly. Refresh the page to start a clean game.
 
 ## What I practiced
 
-- Functions
-- Conditionals
-- `while` loops
-- Converting `prompt()` input to numbers
+- Selecting and updating elements with the DOM
+- Handling click events
+- Using `data-*` attributes
+- Functions and conditionals
 - Random numbers with `Math.random()`
+- Layout with Flexbox
+
+## Author
+
+MaJo
