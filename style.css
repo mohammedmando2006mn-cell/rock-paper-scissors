@@ -1,0 +1,25 @@
+body{
+    background-color: rgb(41, 40, 40);
+    color: white;
+    text-align: center;
+}
+.rps_choice-btns{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-bottom: 50px;
+}
+.img{
+    width: 100px;
+    height: auto;
+}
+.rock,.paper,.scissor{
+    border-radius: 50px;
+}
+
+.score{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin: 50px;
+}
